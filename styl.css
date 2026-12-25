@@ -108,7 +108,7 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.02
 
 /* ---------- jarmarki ---------- */
 .jarmarki{display:grid;gap:0;margin-top:24px;border-top:1px solid var(--linia)}
-.jarmark{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:12px 0;
+.jarmark{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:12px 0;
   border-bottom:1px solid var(--linia);align-items:baseline}
 .jarmark b{font-family:var(--display);white-space:nowrap}
 .jarmark span{color:var(--atrament-jasny);font-size:.96rem}
